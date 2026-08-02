@@ -32,7 +32,7 @@ requests
 
 pypdf
 python-docx
-
+sentence-transformers==5.1.0
 ffmpeg-python
 
 loguru
