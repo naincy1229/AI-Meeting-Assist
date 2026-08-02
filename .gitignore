@@ -1,0 +1,14 @@
+node_modules
+dist
+__pycache__
+*.pyc
+.env
+venv
+*.egg-info
+.pytest_cache
+test.db
+storage/*
+!storage/.gitkeep
+chroma_data/*
+!chroma_data/.gitkeep
+tsconfig.tsbuildinfo
