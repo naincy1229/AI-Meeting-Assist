@@ -173,5 +173,4 @@ Full interactive docs are available at `/api/docs` (Swagger) once running. Highl
   a per-meeting ChromaDB collection, and grounds answers in retrieved chunks.
 - AI credits are deducted per processed meeting (`ai_credits` on the `User` model) as a simple
   usage-metering mechanism you can wire up to billing.
-#   A I - M e e t i n g - A s s i s t  
- 
+#
